@@ -1,0 +1,6 @@
+{
+  "name": "Física IA",
+  "description": "Asistente inteligente de física elemental con simulaciones animadas de caída libre, fuerzas y ondas, ejercicios cotidianos interactivos y estudio adaptativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
